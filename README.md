@@ -49,7 +49,7 @@ I enjoy working across the stack — from designing clean UIs to building scalab
 💬 **Real-Time Chat App (MERN)**  
   🔗 https://github.com/prachikedia07/chatApp
 
-- 📊 **Team Finance Platform (Next.js)**  
+📊 **Team Finance Platform (Next.js)**  
   🔗 https://github.com/prachikedia07/workspaceApp
 
 ---
@@ -71,14 +71,6 @@ I enjoy working across the stack — from designing clean UIs to building scalab
 - ✅ Build **backend-heavy & scalable systems**
 - ✅ Prepare for **SDE internships & roles**
 - ✅ Grow as a well-rounded **software engineer**
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07&layout=compact&theme=transparent&hide_border=true)
-![Streak](https://streak-stats.demolab.com?user=prachikedia07&theme=transparent&hide_border=true)
 
 ---
 
