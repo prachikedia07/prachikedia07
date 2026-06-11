@@ -23,6 +23,16 @@ real-time systems, backend pipelines, and clean frontends.
 
 **Tools** · Prisma · Postman · Git
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
 ---
 
 ## Projects I'm most proud of
@@ -48,7 +58,7 @@ OAuth 2.0 + JWT, expense tracking, budget allocation, and automated
 email notifications.
 
 → [GitHub](https://github.com/prachikedia07/workspaceApp)
-&nbsp;|&nbsp; [Live Demo](#)
+&nbsp;|&nbsp; [Live Demo](https://work-space-app.vercel.app/)
 
 ---
 
@@ -60,7 +70,7 @@ latency. JWT-authenticated REST APIs, Cloudinary media pipeline
 with CDN-accelerated delivery.
 
 → [GitHub](https://github.com/prachikedia07/chatApp)
-&nbsp;|&nbsp; [Live Demo](#)
+&nbsp;|&nbsp; [Live Demo](https://chat-app-neon-ten-95.vercel.app/login)
 
 ---
 
@@ -80,22 +90,6 @@ with CDN-accelerated delivery.
 ![Prachi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07&layout=compact&theme=tokyonight&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=prachikedia07&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
----
-
-## Skill badges
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 ---
 
