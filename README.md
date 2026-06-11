@@ -1,89 +1,104 @@
-# 👋 Hi, I'm Prachi Kedia
+# Hey, I'm Prachi 👋
 
-🎓 **2nd Year Mechanical Engineering Undergraduate (2024–2028)**  
-🏫 **National Institute of Technology, Durgapur**  
-💻 **Full Stack Developer (MERN) | DSA & Problem Solving**
-
----
-
-## 🚀 About Me
-
-I’m a **Full Stack Developer** with hands-on experience building **production-style web applications** using the **MERN stack and Next.js**, alongside a strong focus on **Data Structures & Algorithms**.
-
-I enjoy working across the stack — from designing clean UIs to building scalable backend APIs — and I’m continuously strengthening my **core CS fundamentals** to prepare for software engineering roles.
+Full Stack Engineer. I build things that work at scale — REST APIs,
+real-time systems, backend pipelines, and clean frontends.
 
 ---
 
-## 🧠 What I’m Currently Focused On
+## What I'm working with
 
-- 📌 **Full Stack Development** – MERN, Next.js, real-time apps  
-- 📌 **Backend Engineering** – REST APIs, authentication, databases  
-- 📌 **DSA in C++** – Consistent LeetCode practice  
-- 📌 **Core CS** – OOPs, DBMS, system fundamentals  
+**Languages** · JavaScript (ES6+) · TypeScript · C++ · Python
 
----
+**Backend** · Node.js · Express.js · Fastify · REST APIs · WebSockets
+· BullMQ · Redis · Rate Limiting
 
-## 🛠️ Technical Skills
+**Frontend** · React.js · Next.js · Tailwind CSS · Recharts
 
-### 💻 Programming Languages
-- **C**
-- **C++** (OOPs, STL, DSA)
-- **JavaScript, Typescript**
+**Databases** · MongoDB · PostgreSQL · Redis
 
-### 🌐 Full Stack Web Development
-- **Frontend**: HTML5, CSS3, React.js, Next.js  
-- **Backend**: Node.js, Express.js  
-- **Database**: MongoDB  
-- **Real-Time**: WebSockets / Socket.IO  
+**Auth** · JWT · OAuth 2.0 · NextAuth.js · Clerk
 
-### ⚙️ Tools & Platforms
-- Git & GitHub  
-- VS Code  
-- Postman  
-- Linux (basic)
+**DevOps** · Docker · GitHub Actions (CI/CD) · Prometheus · Grafana
+· Render · Vercel
+
+**Tools** · Prisma · Postman · Git
 
 ---
 
-## 📂 Featured Projects
+## Projects I'm most proud of
 
-💬 **Real-Time Chat App (MERN)**  
-  🔗 https://github.com/prachikedia07/chatApp
+### ⚡ Notification System API
+`Node.js · Fastify · TypeScript · BullMQ · Redis · Prometheus · Grafana · Docker`
 
-📊 **Team Finance Platform (Next.js)**  
-  🔗 https://github.com/prachikedia07/workspaceApp
+Async notification pipeline sustaining ~101 req/sec across 2k
+requests at 50 concurrent connections. Exponential backoff retry,
+Redis rate limiting, 4 Prometheus metrics visualized in Grafana,
+fully containerized with Docker Compose.
 
----
-
-## 🧩 Data Structures & Algorithms
-
-- Solving problems regularly on **LeetCode**
-- Strong grasp of:
-  - Arrays, Strings, Hashing
-  - Stacks & Queues
-  - Trees & Recursion
-- Writing optimized **C++ solutions** with proper time & space analysis
+→ [GitHub](https://github.com/prachikedia07/notification-system-api)
+&nbsp;|&nbsp; Live metrics on Render
 
 ---
 
-## 🎯 Goals
+### 📊 TeamFinance Workspace
+`Next.js · TypeScript · MongoDB · OAuth 2.0 · Recharts · Nodemailer`
 
-- ✅ Strengthen **DSA & problem-solving**
-- ✅ Build **backend-heavy & scalable systems**
-- ✅ Prepare for **SDE internships & roles**
-- ✅ Grow as a well-rounded **software engineer**
+Collaborative finance dashboard with 3-tier RBAC (Owner/Admin/Member),
+OAuth 2.0 + JWT, expense tracking, budget allocation, and automated
+email notifications.
 
----
-
-## 📅 GitHub Contribution Calendar
-
-![Prachi's GitHub Chart](https://ghchart.rshah.org/2ECC71/prachikedia07)
+→ [GitHub](https://github.com/prachikedia07/workspaceApp)
+&nbsp;|&nbsp; [Live Demo](#)
 
 ---
 
-## 📫 Connect With Me
+### 💬 Real-Time Chat App
+`React · Node.js · Socket.io · MongoDB · JWT · Cloudinary`
 
-- 💼 **LinkedIn**: https://www.linkedin.com/in/prachi-kedia-874a50314/
+Bidirectional messaging with end-to-end delivery under <100ms
+latency. JWT-authenticated REST APIs, Cloudinary media pipeline
+with CDN-accelerated delivery.
+
+→ [GitHub](https://github.com/prachikedia07/chatApp)
+&nbsp;|&nbsp; [Live Demo](#)
 
 ---
 
-⭐ *Building real products. Solving real problems. Learning every day.*
+## Currently
+
+- 🏢 **Interning** @ The Career Artist — full-stack, AI pipelines,
+  recruiter tooling
+- 🧠 **DSA** — 250+ problems solved on LeetCode / CodeChef / GFG
+- 📚 **Core CS** — OS, DBMS, OOP, DSA
+
+---
+
+## GitHub Stats
+
+![Prachi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07&layout=compact&theme=tokyonight&hide_border=true)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=prachikedia07&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+## Skill badges
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+---
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/prachi-kedia-874a50314/) &nbsp;·&nbsp;
+[LeetCode](https://leetcode.com/u/prachi_kedia/) &nbsp;·&nbsp;
+prachikedia2005@gmail.com
