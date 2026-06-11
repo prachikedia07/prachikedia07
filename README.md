@@ -68,9 +68,11 @@ with CDN-accelerated delivery.
 
 - 🏢 **Interning** @ The Career Artist — full-stack, AI pipelines,
   recruiter tooling
-- 🧠 **DSA** — 250+ problems solved on LeetCode / CodeChef / GFG
-- 📚 **Core CS** — OS, DBMS, OOP, DSA
+  ## Also
 
+- 250+ problems solved across LeetCode, CodeChef, GFG
+- C++ for DSA, TypeScript for everything production
+- Currently going deep on system design and scalable architecture
 ---
 
 ## GitHub Stats
@@ -102,3 +104,6 @@ with CDN-accelerated delivery.
 [LinkedIn](https://www.linkedin.com/in/prachi-kedia-874a50314/) &nbsp;·&nbsp;
 [LeetCode](https://leetcode.com/u/prachi_kedia/) &nbsp;·&nbsp;
 prachikedia2005@gmail.com
+
+---
+*solving problems, one commit at a time.*
