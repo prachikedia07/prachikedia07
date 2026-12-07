@@ -65,13 +65,15 @@ A collaborative finance management platform featuring role-based access control,
 ---
 
 
+
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=prachikedia07&theme=tokyo-night&hide_border=true&area=true)
+
 
 ---
 
