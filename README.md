@@ -1,95 +1,73 @@
 # Hey, I'm Prachi 👋
 
-Full Stack Engineer. I build things that work at scale — REST APIs,
-real-time systems, backend pipelines, and clean frontends.
+### SDE Enthusiast · Backend Engineering · AI Systems
+
+Mechanical Engineering undergraduate exploring the intersection of software engineering and AI. I enjoy solving problems, understanding how systems work under the hood, and building things that solve actual problems.
+
+Currently focused on strengthening my CS fundamentals, backend engineering and understanding AI beyond just API integrations.
 
 ---
 
-## What I'm working with
+### 🛠️ Tech Stack
 
-**Languages** · JavaScript (ES6+) · TypeScript · C++ · Python
+\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,ts,nodejs,express,fastapi,react,nextjs,tailwind,mongodb,postgres,redis,prisma,docker,git,github,postman,vscode&perline=10](https://skillicons.dev/icons?i=c,cpp,python,js,ts,nodejs,express,fastapi,react,nextjs,tailwind,mongodb,postgres,redis,prisma,docker,git,github,postman,vscode\&perline=10)" /> \</p>
 
-**Backend** · Node.js · Express.js · Fastify · REST APIs · WebSockets
-· BullMQ · Redis · Rate Limiting
-
-**Frontend** · React.js · Next.js · Tailwind CSS · Recharts
-
-**Databases** · MongoDB · PostgreSQL · Redis
-
-**Auth** · JWT · OAuth 2.0 · NextAuth.js · Clerk
-
-**DevOps** · Docker · GitHub Actions (CI/CD) · Prometheus · Grafana
-· Render · Vercel
-
-**Tools** · Prisma · Postman · Git
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+\<p> \<img src="[https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white](https://img.shields.io/badge/Fastify-000000?style=flat\&logo=fastify\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/BullMQ-CB3837?style=flat](https://img.shields.io/badge/BullMQ-CB3837?style=flat)" /> \<img src="[https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-8E75B2?style=flat\&logo=googlegemini\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=flat\&logo=prometheus\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=flat\&logo=grafana\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat\&logo=githubactions\&logoColor=white)" /> \</p>
 
 ---
 
-## Projects I'm most proud of
+### 🚀 Featured Projects
 
-### ⚡ Notification System API
-`Node.js · Fastify · TypeScript · BullMQ · Redis · Prometheus · Grafana · Docker`
+**🛡️ RiskFailsafe AI — AI-Assisted Fraud Detection**
 
-Async notification pipeline sustaining ~101 req/sec across 2k
-requests at 50 concurrent connections. Exponential backoff retry,
-Redis rate limiting, 4 Prometheus metrics visualized in Grafana,
-fully containerized with Docker Compose.
+`Node.js` `TypeScript` `Prisma` `PostgreSQL` `Gemini` `Next.js`
 
-→ [GitHub](https://github.com/prachikedia07/notification-system-api)
-&nbsp;|&nbsp; Live metrics on Render
+A payment fraud detection system that identifies suspicious transaction patterns. Built a risk analysis pipeline using transaction features, merchant-level baselines and anomaly detection. Integrated Gemini to analyse suspicious transactions and generate understandable risk insights. Tested using synthetic transaction data across multiple anomaly scenarios.
 
----
+→ [Repository](https://github.com/prachikedia07/risk-failsafe-ai)
 
-### 📊 TeamFinance Workspace
-`Next.js · TypeScript · MongoDB · OAuth 2.0 · Recharts · Nodemailer`
+**⚡ Notification System API — Async Processing**
 
-Collaborative finance dashboard with 3-tier RBAC (Owner/Admin/Member),
-OAuth 2.0 + JWT, expense tracking, budget allocation, and automated
-email notifications.
+`Node.js` `Fastify` `TypeScript` `BullMQ` `Redis` `Docker` `Prometheus` `Grafana`
 
-→ [GitHub](https://github.com/prachikedia07/workspaceApp)
-&nbsp;|&nbsp; [Live Demo](https://work-space-app.vercel.app/)
+Built an asynchronous notification pipeline with background job processing, retries and rate limiting. Load tested at approximately 101 req/sec with 50 concurrent connections. Integrated Prometheus metrics and Grafana dashboards for monitoring.
 
----
+→ [Repository](https://github.com/prachikedia07/notification-system-api)
 
-### 💬 Real-Time Chat App
-`React · Node.js · Socket.io · MongoDB · JWT · Cloudinary`
+**📊 TeamFinance — Collaborative Workspace**
 
-Bidirectional messaging with end-to-end delivery under <100ms
-latency. JWT-authenticated REST APIs, Cloudinary media pipeline
-with CDN-accelerated delivery.
+`Next.js` `TypeScript` `MongoDB` `OAuth` `Recharts` `Nodemailer`
 
-→ [GitHub](https://github.com/prachikedia07/chatApp)
-&nbsp;|&nbsp; [Live Demo](https://chat-app-neon-ten-95.vercel.app/login)
+A collaborative finance management platform featuring role-based access control, expense tracking, budget allocation, analytics dashboards and automated email notifications.
+
+→ [Repository](https://github.com/prachikedia07/workspaceApp) · [Live Demo](https://work-space-app.vercel.app/)
 
 ---
 
-## Currently
+### 🧠 Currently
 
-- 🏢 **Interning** @ The Career Artist — full-stack, AI pipelines,
-  recruiter tooling
-  ## Also
-
-- 250+ problems solved across LeetCode, CodeChef, GFG
-- C++ for DSA, TypeScript for everything production
-- Currently going deep on system design and scalable architecture
----
-
-## Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/prachi-kedia-874a50314/) &nbsp;·&nbsp;
-[LeetCode](https://leetcode.com/u/prachi_kedia/) &nbsp;·&nbsp;
-prachikedia2005@gmail.com
+- Strengthening CS fundamentals — OS, DBMS, CN and OOP.
+- Practising DSA and competitive programming.
+- Going deeper into backend architecture and system design.
+- Exploring AI/ML fundamentals, LLMs and practical AI applications.
+- Learning to build better systems by understanding the engineering behind them.
 
 ---
-*solving problems, one commit at a time.*
+
+### 📈 GitHub Stats
+
+\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=prachikedia07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=prachikedia07\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=prachikedia07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=prachikedia07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=prachikedia07\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center"> \<img src="[https://github-profile-trophy.vercel.app/?username=prachikedia07&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=prachikedia07\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+
+---
+
+### 🔗 Let's Connect
+
+\<p> \<a href="[https://www.linkedin.com/in/prachi-kedia-874a50314/](https://www.linkedin.com/in/prachi-kedia-874a50314/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a> \<a href="[https://leetcode.com/u/prachi_kedia/](https://leetcode.com/u/prachi_kedia/)">\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />\</a> \<a href="mailto\:prachikedia2005\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
+
+---
+
+\<p align="center"> \<i>Curiosity-driven. Learning by building. Improving one commit at a time. ✨\</i> \</p>
